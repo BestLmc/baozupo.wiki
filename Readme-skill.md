@@ -19,6 +19,7 @@ suffix 后缀
 
 ## github api
 github api: https://api.github.com//
+
 `
 {
 	"current_user_url": "https://api.github.com/user",
@@ -60,6 +61,7 @@ github api: https://api.github.com//
 github repository api: https://api.github.com/repos/BestLmc/baozupo
 
 response:
+
 `{
 	"id": 542057193,
 	"node_id": "R_kgDOIE8i6Q",
@@ -167,7 +169,8 @@ response:
 	"temp_clone_token": null,
 	"network_count": 0,
 	"subscribers_count": 1
-}`
+}
+`
 
 ## result
 [![GitHub stars](https://img.shields.io/badge/dynamic/json?color=000000&label=GitHub%20stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FBestLmc%2Fbaozupo)](https://github.com/BestLmc/baozupo)
